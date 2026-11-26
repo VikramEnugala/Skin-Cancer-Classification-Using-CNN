@@ -1,0 +1,26 @@
+
+# Dataset - do not upload large image files
+Dataset/
+HAM10000_images_part_1/
+HAM10000_images_part_2/
+
+# Old and backup models
+Models/skin_cancer_cnn_model.keras
+Models/skin_cancer_cnn_v1_best.keras
+Models/skin_cancer_cnn_v3_best.keras
+Models/skin_cancer_cnn_v3_extended_best.keras
+Models/skin_cancer_cnn_v3_final.keras
+Models/skin_cancer_cnn_v4_best.keras
+Models/skin_cancer_cnn_v5_best.keras
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/

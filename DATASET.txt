@@ -1,0 +1,13 @@
+HAM10000 Skin Lesion Dataset
+
+Dataset Name: Human Against Machine with 10,000 Training Images (HAM10000)
+
+Dataset Description: The dataset contains 10,015 dermoscopic images belonging to seven categories of skin lesions.
+
+Official Dataset Source:
+https://doi.org/10.7910/DVN/DBW86T
+
+Research Paper:
+https://doi.org/10.1038/sdata.2018.161
+
+The dataset is used for academic and research purposes in the Skin Cancer Classification Using CNN project.

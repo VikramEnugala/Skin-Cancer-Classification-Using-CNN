@@ -1,0 +1,8 @@
+Image Path,Disease Category,Probability (%)
+C:/Users/vikra/OneDrive/Desktop/Skin_Cancer_Classification/Dataset/HAM10000_images_part_2/ISIC_0029316.jpg,MEL,38.021217
+C:/Users/vikra/OneDrive/Desktop/Skin_Cancer_Classification/Dataset/HAM10000_images_part_2/ISIC_0029316.jpg,NV,31.397978
+C:/Users/vikra/OneDrive/Desktop/Skin_Cancer_Classification/Dataset/HAM10000_images_part_2/ISIC_0029316.jpg,BKL,11.413174
+C:/Users/vikra/OneDrive/Desktop/Skin_Cancer_Classification/Dataset/HAM10000_images_part_2/ISIC_0029316.jpg,BCC,7.180634
+C:/Users/vikra/OneDrive/Desktop/Skin_Cancer_Classification/Dataset/HAM10000_images_part_2/ISIC_0029316.jpg,AKIEC,6.2604694
+C:/Users/vikra/OneDrive/Desktop/Skin_Cancer_Classification/Dataset/HAM10000_images_part_2/ISIC_0029316.jpg,DF,3.058123
+C:/Users/vikra/OneDrive/Desktop/Skin_Cancer_Classification/Dataset/HAM10000_images_part_2/ISIC_0029316.jpg,VASC,2.668405
